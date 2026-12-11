@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Masahati</string>
+    <string name="dpc_receiver_label">Masahati Work Profile Controller</string>
+    <string name="dpc_receiver_description">Manages your local Masahati work profile so copied apps run with independent data.</string>
+    <string name="work_profile_default_name">Masahati Work</string>
+
+    <!-- Main screen -->
+    <string name="home_subtitle">Run independent copies of installed apps inside an Android work profile</string>
+    <string name="search_apps_placeholder">Search installed apps…</string>
+    <string name="filter_all">All</string>
+    <string name="filter_copied">Copied</string>
+    <string name="filter_user_apps">User apps</string>
+    <string name="filter_system_apps">System apps</string>
+
+    <!-- Primary actions -->
+    <string name="action_create_copy">Create copy</string>
+    <string name="action_install_in_work_profile">Install in work profile</string>
+    <string name="action_open_original">Open original</string>
+    <string name="action_open_copy">Open copy</string>
+    <string name="action_remove_copy">Remove copy</string>
+    <string name="action_setup_work_profile">Set up work profile</string>
+    <string name="action_resume_work_profile">Turn on work profile</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_continue">Continue to Android setup</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_dismiss">Dismiss</string>
+
+    <!-- Copy statuses -->
+    <string name="status_copy_ready">Copy ready</string>
+    <string name="status_work_profile_paused">Work profile is paused</string>
+    <string name="status_not_copied">Not copied</string>
+    <string name="status_store_install_needed">Install via work store</string>
+    <string name="status_setup_required">Work profile needed</string>
+    <string name="status_managed_externally">Managed by another organization</string>
+    <string name="status_not_supported">Unsupported on this device</string>
+
+    <!-- Work profile onboarding -->
+    <string name="setup_dialog_title">Why Masahati needs a work profile</string>
+    <string name="setup_dialog_body">Android keeps every app’s data isolated by user profile. Setting up a local work profile lets Masahati install a second copy of your apps with completely separate logins, storage, and notifications—without root access.\n\nOn the next screen, Android will ask for your consent to create the work profile. Setup is marked complete only after Android finishes provisioning and enables the profile.</string>
+</resources>

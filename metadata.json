@@ -1,0 +1,6 @@
+{
+  "name": "Masahati",
+  "description": "Create and launch isolated copies of installed apps inside an Android work profile",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
